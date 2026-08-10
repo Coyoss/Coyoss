@@ -26,16 +26,16 @@
 
 <br>
 
-<a href="https://github.com/SEU_USUARIO">
+<a href="https://github.com/Coyoss">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=700&lines=Software+Engineering+Student;Cybersecurity+%7C+DevSecOps+%7C+Cloud;Security+%26+Infrastructure+Enthusiast;Building.+Breaking.+Securing.;Always+Learning%2C+Always+Improving." alt="Typing SVG"/>
 </a>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&label=PROFILE%20VISITS&color=00ff9c&style=for-the-badge" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=Coyoss&label=PROFILE%20VISITS&color=00ff9c&style=for-the-badge" alt="Profile Views"/>
 
-<a href="https://github.com/SEU_USUARIO?tab=followers">
-<img src="https://img.shields.io/github/followers/SEU_USUARIO?style=for-the-badge&logo=github&label=FOLLOWERS&color=111111&labelColor=050505" alt="Followers"/>
+<a href="https://github.com/Coyoss?tab=followers">
+<img src="https://img.shields.io/github/followers/Coyoss?style=for-the-badge&logo=github&label=FOLLOWERS&color=111111&labelColor=050505" alt="Followers"/>
 </a>
 
 </div>
@@ -81,7 +81,7 @@ mission:
 
 <td width="45%" valign="top">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&bg_color=050505&color=00ff9c&line=00ff9c&point=ffffff&area=true&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Coyoss&bg_color=050505&color=00ff9c&line=00ff9c&point=ffffff&area=true&hide_border=true" width="100%"/>
 
 </td>
 </tr>
@@ -200,8 +200,8 @@ mission:
 
 ### `01` — Cybersecurity Lab
 
-<a href="https://github.com/SEU_USUARIO">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=SEU_USUARIO&repo=SEU_REPOSITORIO_1&theme=dark&hide_border=true&bg_color=050505&title_color=00ff9c&icon_color=00ff9c&text_color=ffffff" width="100%"/>
+<a href="https://github.com/Coyoss">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Coyoss&repo=SEU_REPOSITORIO_1&theme=dark&hide_border=true&bg_color=050505&title_color=00ff9c&icon_color=00ff9c&text_color=ffffff" width="100%"/>
 </a>
 
 Security-focused experiments, penetration testing labs, vulnerability analysis and defensive techniques.
@@ -212,8 +212,8 @@ Security-focused experiments, penetration testing labs, vulnerability analysis a
 
 ### `02` — Pharmacy Platform
 
-<a href="https://github.com/SEU_USUARIO">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=SEU_USUARIO&repo=SEU_REPOSITORIO_2&theme=dark&hide_border=true&bg_color=050505&title_color=00ff9c&icon_color=00ff9c&text_color=ffffff" width="100%"/>
+<a href="https://github.com/Coyoss">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Coyoss&repo=SEU_REPOSITORIO_2&theme=dark&hide_border=true&bg_color=050505&title_color=00ff9c&icon_color=00ff9c&text_color=ffffff" width="100%"/>
 </a>
 
 Digital platform designed to automate pharmacy credit accounts, payments and customer notifications.
@@ -228,8 +228,8 @@ Digital platform designed to automate pharmacy credit accounts, payments and cus
 
 ### `03` — Anti-Phishing Research
 
-<a href="https://github.com/SEU_USUARIO">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=SEU_USUARIO&repo=SEU_REPOSITORIO_3&theme=dark&hide_border=true&bg_color=050505&title_color=00ff9c&icon_color=00ff9c&text_color=ffffff" width="100%"/>
+<a href="https://github.com/Coyoss">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Coyoss&repo=SEU_REPOSITORIO_3&theme=dark&hide_border=true&bg_color=050505&title_color=00ff9c&icon_color=00ff9c&text_color=ffffff" width="100%"/>
 </a>
 
 Browser security research focused on reducing social engineering and phishing risks.
@@ -240,8 +240,8 @@ Browser security research focused on reducing social engineering and phishing ri
 
 ### `04` — TaskPet
 
-<a href="https://github.com/SEU_USUARIO">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=SEU_USUARIO&repo=SEU_REPOSITORIO_4&theme=dark&hide_border=true&bg_color=050505&title_color=00ff9c&icon_color=00ff9c&text_color=ffffff" width="100%"/>
+<a href="https://github.com/Coyoss">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Coyoss&repo=SEU_REPOSITORIO_4&theme=dark&hide_border=true&bg_color=050505&title_color=00ff9c&icon_color=00ff9c&text_color=ffffff" width="100%"/>
 </a>
 
 A lightweight desktop companion combining software engineering, automation and pixel-art game mechanics.
@@ -292,17 +292,17 @@ A lightweight desktop companion combining software engineering, automation and p
 
 <div align="center">
 
-<a href="https://github.com/SEU_USUARIO">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&count_private=true&hide_border=true&bg_color=050505&title_color=00ff9c&icon_color=00ff9c&text_color=ffffff&ring_color=00ff9c"/>
+<a href="https://github.com/Coyoss">
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Coyoss&show_icons=true&count_private=true&hide_border=true&bg_color=050505&title_color=00ff9c&icon_color=00ff9c&text_color=ffffff&ring_color=00ff9c"/>
 </a>
 
-<a href="https://github.com/SEU_USUARIO">
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&langs_count=10&hide_border=true&bg_color=050505&title_color=00ff9c&text_color=ffffff"/>
+<a href="https://github.com/Coyoss">
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Coyoss&layout=compact&langs_count=10&hide_border=true&bg_color=050505&title_color=00ff9c&text_color=ffffff"/>
 </a>
 
 <br><br>
 
-<img src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=dark&hide_border=true&background=050505&ring=00ff9c&fire=00ff9c&currStreakLabel=00ff9c" width="70%"/>
+<img src="https://streak-stats.demolab.com?user=Coyoss&theme=dark&hide_border=true&background=050505&ring=00ff9c&fire=00ff9c&currStreakLabel=00ff9c" width="70%"/>
 
 </div>
 
@@ -312,7 +312,7 @@ A lightweight desktop companion combining software engineering, automation and p
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&bg_color=050505&color=ffffff&line=00ff9c&point=ffffff&area_color=00ff9c&area=true&hide_border=true&custom_title=Contribution%20Activity" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Coyoss&bg_color=050505&color=ffffff&line=00ff9c&point=ffffff&area_color=00ff9c&area=true&hide_border=true&custom_title=Contribution%20Activity" width="95%"/>
 
 </div>
 
@@ -322,7 +322,7 @@ A lightweight desktop companion combining software engineering, automation and p
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=SEU_USUARIO&theme=matrix&no-frame=true&no-bg=true&margin-w=10&column=7" width="95%"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Coyoss&theme=matrix&no-frame=true&no-bg=true&margin-w=10&column=7" width="95%"/>
 
 </div>
 
@@ -332,7 +332,7 @@ A lightweight desktop companion combining software engineering, automation and p
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-contribution-grid-snake-dark.svg" width="95%" alt="Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/Coyoss/Coyoss/output/github-contribution-grid-snake-dark.svg" width="95%" alt="Contribution Snake"/>
 
 </div>
 
