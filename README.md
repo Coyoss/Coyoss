@@ -12,13 +12,13 @@
 
 ```text
 ╔══════════════════════════════════════════════════════════════╗
-║                    [ SYSTEM BOOT ]                          ║
+║                    [ SYSTEM BOOT ]                           ║
 ╠══════════════════════════════════════════════════════════════╣
 ║  █ Loading Artificial Intelligence Core................ OK   ║
-║  █ Initializing Cyber Security Modules................ OK   ║
-║  █ Loading Cloud Infrastructure...................... OK   ║
-║  █ Initializing Software Engineering Environment..... OK   ║
-║  █ Establishing Secure Connection.................... OK   ║
+║  █ Initializing Cyber Security Modules................ OK    ║
+║  █ Loading Cloud Infrastructure...................... OK     ║
+║  █ Initializing Software Engineering Environment..... OK     ║
+║  █ Establishing Secure Connection.................... OK     ║
 ║                                                              ║
 ║  SYSTEM STATUS: ONLINE                                       ║
 ╚══════════════════════════════════════════════════════════════╝
