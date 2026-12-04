@@ -49,15 +49,6 @@ mission: "Turn curiosity into real technical skills."
 <h3>Coyos | TryHackMe</h3>
 <p>Practical cybersecurity learning, CTF challenges and security labs.</p>
 
-<!-- Official TryHackMe dark-theme embed for HTML websites.
-GitHub strips script tags from READMEs; use the linked image below on GitHub.
-<script src="https://tryhackme.com/badge/t/8a066f3d682c4d29bbeb6b877f227198e642dbdc5afaf73455f98f4a5b9056138d91209e8f720c97d11e816cf5c78abc?theme=dark"></script>
--->
-
-<a href="https://tryhackme.com/p/Coyos">
-  <img alt="TryHackMe profile badge — click to view the public profile" src="https://tryhackme-badges.s3.amazonaws.com/Coyos.png" width="420"/>
-</a>
-
 <br/><br/>
 
 <a href="https://tryhackme.com/p/Coyos"><img alt="View full TryHackMe profile and achievements" src="https://img.shields.io/badge/VIEW_PROFILE_%26_BADGES-008f60?style=for-the-badge&amp;logo=tryhackme&amp;logoColor=white"/></a>
@@ -65,18 +56,6 @@ GitHub strips script tags from READMEs; use the linked image below on GitHub.
 <p><sub>Explore my public profile, ranking, progress, completed rooms and earned badges, as available on TryHackMe.</sub></p>
 
 </div>
-
-<!--
-OPTIONAL: EARNED ROOM BADGE GALLERY
-Enable this gallery only after adding real, earned badges.
-Use the badge image URLs supplied by TryHackMe, or save actual images under assets/tryhackme/.
-Repeat the anchor/image line for each earned badge.
-
-<div align="center">
-  <h3>Earned badges</h3>
-  <a href="https://tryhackme.com/p/Coyos"><img src="assets/tryhackme/BADGE_FILENAME.png" width="100" alt="EARNED_BADGE_NAME"/></a>
-</div>
--->
 
 ---
 
