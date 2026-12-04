@@ -51,6 +51,11 @@ mission: "Turn curiosity into real technical skills."
 <h3>Coyos | TryHackMe</h3>
 <p>Practical cybersecurity learning, CTF challenges and security labs.</p>
 
+<!-- Official TryHackMe dark-theme embed for HTML websites.
+GitHub strips script tags from READMEs; use the linked image below on GitHub.
+<script src="https://tryhackme.com/badge/t/8a066f3d682c4d29bbeb6b877f227198e642dbdc5afaf73455f98f4a5b9056138d91209e8f720c97d11e816cf5c78abc?theme=dark"></script>
+-->
+
 <a href="https://tryhackme.com/p/Coyos">
   <img alt="TryHackMe profile badge — click to view the public profile" src="https://tryhackme-badges.s3.amazonaws.com/Coyos.png" width="420"/>
 </a>
