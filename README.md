@@ -179,28 +179,8 @@ mission: "Turn curiosity into real technical skills."
 
 ---
 
-## `06 / github_activity`
 
-<div align="center">
-
-<a href="https://github.com/Coyoss">
-  <img width="48%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Coyoss&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0b0f14&amp;title_color=00ff9c&amp;icon_color=00ff9c&amp;text_color=c9d1d9&amp;ring_color=00ff9c"/>
-</a>
-<a href="https://github.com/Coyoss?tab=repositories">
-  <img width="48%" alt="Most used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Coyoss&amp;layout=compact&amp;hide_border=true&amp;bg_color=0b0f14&amp;title_color=00ff9c&amp;text_color=c9d1d9"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/Coyoss">
-  <img width="95%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Coyoss&amp;bg_color=0b0f14&amp;color=c9d1d9&amp;line=00ff9c&amp;point=ffffff&amp;area=true&amp;area_color=008f60&amp;hide_border=true"/>
-</a>
-
-<a href="https://github.com/Coyoss?tab=repositories"><img alt="Explore repositories" src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-008f60?style=for-the-badge&amp;logo=github&amp;logoColor=white"/></a>
-
-</div>
-
-## `07 / current_objectives`
+## `06 / current_objectives`
 
 ```text
 gabriel@cyberlab:~$ cat roadmap.txt
