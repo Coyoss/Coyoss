@@ -65,7 +65,6 @@ mission:
 
 <td width="45%" valign="top">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Coyoss&bg_color=050505&color=00ff9c&line=00ff9c&point=ffffff&area=true&hide_border=true" width="100%"/>
 
 </td>
 </tr>
