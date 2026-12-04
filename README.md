@@ -42,24 +42,8 @@ focus:
 mission: "Turn curiosity into real technical skills."
 ```
 
-## `02 / tryhackme`
 
-<div align="center">
-
-<h3>Coyos | TryHackMe</h3>
-<p>Practical cybersecurity learning, CTF challenges and security labs.</p>
-
-<br/><br/>
-
-<a href="https://tryhackme.com/p/Coyos"><img alt="View full TryHackMe profile and achievements" src="https://img.shields.io/badge/VIEW_PROFILE_%26_BADGES-008f60?style=for-the-badge&amp;logo=tryhackme&amp;logoColor=white"/></a>
-
-<p><sub>Explore my public profile, ranking, progress, completed rooms and earned badges, as available on TryHackMe.</sub></p>
-
-</div>
-
----
-
-## `03 / security_profile`
+## `02 / security_profile`
 
 <table>
 <tr>
@@ -106,7 +90,7 @@ mission: "Turn curiosity into real technical skills."
 </tr>
 </table>
 
-## `04 / tech_stack`
+## `03 / tech_stack`
 
 <div align="center">
 
@@ -149,7 +133,7 @@ mission: "Turn curiosity into real technical skills."
 
 </div>
 
-## `05 / security_toolkit`
+## `04 / security_toolkit`
 
 <div align="center">
 
@@ -180,7 +164,7 @@ mission: "Turn curiosity into real technical skills."
 ---
 
 
-## `06 / current_objectives`
+## `05 / current_objectives`
 
 ```text
 gabriel@cyberlab:~$ cat roadmap.txt
