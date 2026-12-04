@@ -46,8 +46,6 @@ mission: "Turn curiosity into real technical skills."
 
 <div align="center">
 
-<img alt="Hands-on cybersecurity labs" src="https://img.shields.io/badge/HANDS--ON-CYBERSECURITY-008f60?style=for-the-badge&amp;logo=tryhackme&amp;labelColor=0b0f14"/>
-
 <h3>Coyos | TryHackMe</h3>
 <p>Practical cybersecurity learning, CTF challenges and security labs.</p>
 
