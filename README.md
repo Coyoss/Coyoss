@@ -10,22 +10,6 @@
 
 <br>
 
-```text
-╔══════════════════════════════════════════════════════════════╗
-║                    [ SYSTEM BOOT ]                           ║
-╠══════════════════════════════════════════════════════════════╣
-║  █ Loading Artificial Intelligence Core................ OK   ║
-║  █ Initializing Cyber Security Modules................ OK    ║
-║  █ Loading Cloud Infrastructure...................... OK     ║
-║  █ Initializing Software Engineering Environment..... OK     ║
-║  █ Establishing Secure Connection.................... OK     ║
-║                                                              ║
-║  SYSTEM STATUS: ONLINE                                       ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
-<br>
-
 <a href="https://github.com/Coyoss">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=700&lines=Software+Engineering+Student;Cybersecurity+%7C+DevSecOps+%7C+Cloud;Security+%26+Infrastructure+Enthusiast;Building.+Breaking.+Securing.;Always+Learning%2C+Always+Improving." alt="Typing SVG"/>
 </a>
