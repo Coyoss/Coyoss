@@ -3,7 +3,7 @@
 
 <img width="100%" alt="Gabriel | Software Engineering and Cybersecurity" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,55:0b1716,100:00a96b&height=210&section=header&text=GABRIEL&fontSize=62&fontColor=ffffff&fontAlignY=37&desc=SOFTWARE%20ENGINEERING%20%2F%20CYBERSECURITY&descAlignY=59&descSize=16&animation=fadeIn"/>
 
-<img alt="Software engineering and cybersecurity" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1200&color=00FF9C&center=true&vCenter=true&width=670&lines=Software+Engineering+Graduate;Application+Security+%7C+DevSecOps;Offensive+%26+Defensive+Security;Build.+Break.+Analyze.+Secure."/>
+<img alt="Software engineering and cybersecurity" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1200&color=00FF9C&center=true&vCenter=true&width=670&lines=Software+Engineering;Application+Security+%7C+DevSecOps;Offensive+%26+Defensive+Security;Build.+Break.+Analyze.+Secure."/>
 
 <br/>
 
@@ -26,7 +26,7 @@
 
 ## `01 / whoami`
 
-I'm a **Software Engineering graduate from UNILINS, Brazil**, with a strong interest in cybersecurity, secure software development and infrastructure.
+I'm a **Software Engineering from UNILINS, Brazil**, with a strong interest in cybersecurity, secure software development and infrastructure.
 
 My background in software engineering allows me to approach security from both development and protection perspectives. I'm particularly interested in understanding vulnerabilities, analyzing attack surfaces and building more secure and resilient applications.
 
@@ -34,7 +34,7 @@ My background in software engineering allows me to approach security from both d
 identity:
   name: Gabriel
   location: Brazil
-  education: Software Engineering Graduate | UNILINS
+  education: Software Engineering | UNILINS
 
 focus:
   - Application Security & Pentesting
@@ -197,7 +197,7 @@ STATUS: ALWAYS LEARNING. ALWAYS BUILDING.
 
 <br/><br/>
 
-<sub>Gabriel · Software Engineering Graduate · Cybersecurity</sub>
+<sub>Gabriel · Software Engineering · Cybersecurity</sub>
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:00a96b,50:0b1716,100:050505&height=100&section=footer"/>
 
